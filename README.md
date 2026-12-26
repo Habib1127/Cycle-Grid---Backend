@@ -6,9 +6,9 @@ REST API for the Smart Waste Collection & Recycling Platform
  
 | Name | Link |
 |---|---|
-| Front-end Repo | [Add backend URL](https://your-backend-url) |
-
-| Live Website | [Add frontend URL](https://your-frontend-url) |
+| Live Website | [Click here](https://cycle-grid-frontend.vercel.app) |
+| Front-end Repo | [Click here](https://github.com/Habib1127/Cycle-Grid---Frontend) |
+| Back end Website | [Click here](https://cycle-grid-backend.onrender.com) |
 
  
 ## 📖 About
