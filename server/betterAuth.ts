@@ -48,6 +48,7 @@ export function mountBetterAuth(app: Express): boolean {
     baseURL: appUrl,
     basePath: '/api/better-auth',
     trustedOrigins: [appUrl, ...(frontendOrigin ? [frontendOrigin] : []), 'http://localhost:3001'],
+    account: { accountLinking: { enabled: true, trustedProviders: ['google'], requireLocalEmailVerified: false } },
     emailAndPassword: {
       enabled: true,
       disableSignUp: true,
@@ -63,6 +64,7 @@ export function mountBetterAuth(app: Express): boolean {
             google: {
               clientId: googleId,
               clientSecret: googleSecret,
+              disableImplicitSignUp: true,
             },
           },
         }
